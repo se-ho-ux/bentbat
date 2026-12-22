@@ -3209,3 +3209,10 @@ footer { background: var(--bg-dark); padding: 72px 0 0; }
   .hero-photo { display: block; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r-sm); background: var(--calque); }
   .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 }
+
+/* Lignes de services : plus de numérotation (01, 02…) → 2 colonnes icône + texte */
+.service-row, .list-row { grid-template-columns: 40px 1fr; }
+.service-row--nonum { grid-template-columns: 40px 1fr; }
+@media (max-width: 900px) { .service-row, .list-row, .service-row--nonum { grid-template-columns: 34px 1fr; } }
+@media (max-width: 600px) { .service-row, .list-row, .service-row--nonum { grid-template-columns: 28px 1fr; } }
+@media (max-width: 400px) { .service-row, .list-row, .service-row--nonum { grid-template-columns: 26px 1fr; } }

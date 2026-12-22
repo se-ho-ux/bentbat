@@ -159,7 +159,6 @@ def build(c):
     steps = ''.join(
         f'''
         <div class="list-row">
-          <span class="sr-num">{i:02d}</span>
           <span class="sr-icon"><i class="fas fa-{e["icon"]}"></i></span>
           <div class="sr-body">
             <h3>{esc(e["titre"])}</h3>
