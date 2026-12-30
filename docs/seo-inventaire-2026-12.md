@@ -1,5 +1,7 @@
 # Inventaire SEO benbat.fr - décembre 2026
 
+> Note du 30/12/2026 : instantané du 15/12, antérieur au retrait de Marseille de la zone annoncée. Les titres et descriptions cités ici ne sont plus à jour ; la référence est le code des pages et `python3 scripts/qa.py`.
+
 Généré par script le 2026-12-15. Liens entrants/sortants comptés dans le contenu principal (hors en-tête/pied).
 
 ## 404.html
