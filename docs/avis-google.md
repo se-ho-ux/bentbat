@@ -47,3 +47,5 @@ Les faux témoignages d'origine (Marie Rousseau, Thomas Mercier, Sophie Laurent)
 - Fraîcheur : les avis sont lus à chaque affichage, il n'y a rien à actualiser.
 - Surveiller dans Google Cloud (*APIs et services → Métriques*) le nombre d'appels Place Details.
 - Rotation de la clé : créer une nouvelle clé, `wrangler secret put`, supprimer l'ancienne.
+
+**Mise à jour du 31/12/2026** : fiche relue sur Google Maps, note 4,9, **14 avis** (1 nouvel avis de décembre, ajouté en tête de `a-propos.html`, en remplacement de celui de Rachida Aboulhouda pour garder 6 cartes). Le relais n'est toujours pas déployé (`ENDPOINT` vide, KV non créé) : il exige un compte de facturation Google Cloud, une clé API et un compte Cloudflare, que seul le propriétaire peut créer.
