@@ -25,7 +25,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PARTIALS = ROOT / 'src' / 'partials'
 SKIP = {'plaquette.html'}  # document autonome, hors gabarit
 
-VERSIONS = {'css': 40, 'main': 14, 'consent': 3, 'reviews': 4}
+VERSIONS = {'css': 40, 'main': 14, 'consent': 3, 'reviews': 4, 'icons': 1}
 
 MARK = re.compile(r'([ \t]*)<!-- @shared:([\w-]+)([^>]*?)-->\n(.*?)\1<!-- @end:\2 -->', re.S)
 
@@ -71,7 +71,7 @@ def render(name, p):
     html = re.sub(r'\{\{a:([\w-]+)\}\}', lambda m: ' class="active"' if m.group(1) == active else '', html)
     html = html.replace('{{services_cols}}', services_cols())
     html = html.replace('{{v:css}}', str(VERSIONS['css']))
-    for k in ('main', 'consent', 'reviews'):
+    for k in ('main', 'consent', 'reviews', 'icons'):
         html = html.replace('{{v:%s}}' % k, str(VERSIONS[k]))
     if name == 'scripts' and not p.get('reviews'):
         html = '\n'.join(l for l in html.split('\n') if 'reviews.js' not in l)

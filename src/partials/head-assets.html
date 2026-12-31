@@ -40,14 +40,10 @@
   } catch (e) {}
 </script>
 <!-- ──────────────────────────────────────────────────────────────────── -->
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="preload" href="fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css?v={{v:css}}">
-<!-- Font Awesome hors du chemin critique : la feuille bloquait le rendu
-     ~1 s (connexion cross-origin). Les icônes sont décoratives, elles
-     accompagnent toujours un libellé texte. -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" media="print" onload="this.media='all';this.onload=null">
-<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous"></noscript>
+<!-- Icônes : css/icons.css (généré par scripts/build_icons.py, Phosphor MIT). Plus de Font Awesome ni de requête externe. -->
+<link rel="stylesheet" href="css/icons.css?v={{v:icons}}">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">

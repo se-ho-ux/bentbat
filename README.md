@@ -22,6 +22,7 @@ Les 14 pages (`renovation-complete`, `salle-de-bain`, `cuisine`, `peinture`, `pl
 1. `python3 scripts/sync_tarifs.py` (si la grille de `tarifs.html` change)
 2. `python3 scripts/build_services.py` (si un contenu de service change)
 3. `python3 scripts/build_sitemap.py` (si une page est ajoutée ou retirée)
-4. `python3 scripts/qa.py` : audit SEO/technique (titres, descriptions, h1, liens, images, JSON-LD, sitemap)
+4. `python3 scripts/build_icons.py` (si une nouvelle icône `fa-…` est utilisée : l'associer à une icône Phosphor dans `ICONS`, puis monter `VERSIONS['icons']`)
+5. `python3 scripts/qa.py` : audit SEO/technique (titres, descriptions, h1, liens, images, JSON-LD, sitemap)
 
 Le workflow GitHub « Check Site » rejoue ces contrôles à chaque envoi qui touche ces fichiers.
