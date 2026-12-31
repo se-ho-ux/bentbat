@@ -72,7 +72,7 @@
   <!-- ──────────────────────────────────────────────────────────────────── -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="preload" href="fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=39">
+  <link rel="stylesheet" href="css/style.css?v=40">
   <!-- Font Awesome hors du chemin critique : la feuille bloquait le rendu
        ~1 s (connexion cross-origin). Les icônes sont décoratives, elles
        accompagnent toujours un libellé texte. -->
@@ -495,8 +495,8 @@
               <input type="hidden" name="service_principal">
             </fieldset>
             <div class="form-group">
-              <label for="message">Description du projet <span class="req">*</span></label>
-              <textarea id="message" name="message" placeholder="Décrivez votre projet : adresse ou ville, état du logement, délais souhaités, contraintes…" required></textarea>
+              <label for="message">Description du projet <span class="opt">(facultatif)</span></label>
+              <textarea id="message" name="message" placeholder="Si vous le souhaitez : ville, état du logement, délais, contraintes. Nous vous rappelons pour préciser le reste."></textarea>
             </div>
             <!-- Source du lead, remplie par js/main.js (attribution interne, jamais envoyée à Google) -->
             <input type="hidden" name="source_page_entree" data-attr="landing">

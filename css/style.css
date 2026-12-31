@@ -3216,3 +3216,32 @@ footer { background: var(--bg-dark); padding: 72px 0 0; }
 @media (max-width: 900px) { .service-row, .list-row, .service-row--nonum { grid-template-columns: 34px 1fr; } }
 @media (max-width: 600px) { .service-row, .list-row, .service-row--nonum { grid-template-columns: 28px 1fr; } }
 @media (max-width: 400px) { .service-row, .list-row, .service-row--nonum { grid-template-columns: 26px 1fr; } }
+
+/* ── Accueil : un seul CTA principal, preuve sociale sous le hero ─────────── */
+.hero-link {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 4px;
+  font-weight: 600; font-size: 0.9375rem; letter-spacing: -0.01em;
+  color: var(--text);
+  text-decoration: underline; text-decoration-color: var(--border);
+  text-underline-offset: 6px; text-decoration-thickness: 1.5px;
+  transition: text-decoration-color var(--t) var(--ease-out), color var(--t) var(--ease-out);
+}
+.hero-link i { font-size: 0.75rem; transition: transform var(--t) var(--ease-out); }
+.hero-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.hero-link:hover i { transform: translateX(3px); }
+.hero-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.hero-rating {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 16px;
+  font-size: 0.875rem; color: var(--text-muted);
+}
+.hero-rating strong { color: var(--text); }
+.hero-rating-stars { color: var(--accent); letter-spacing: 2px; font-size: 0.8125rem; }
+.hero-rating:hover { color: var(--text); }
+.hero-rating:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.why-point { gap: 0; }
+@media (min-width: 769px) {
+  .hero-actions { align-items: center; gap: 20px; }
+}
+.form-group .opt { font-weight: 400; color: var(--text-muted); font-size: 0.8125rem; }

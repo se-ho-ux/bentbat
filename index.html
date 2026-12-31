@@ -75,7 +75,7 @@
   <!-- ──────────────────────────────────────────────────────────────────── -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="preload" href="fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=39">
+  <link rel="stylesheet" href="css/style.css?v=40">
   <!-- Font Awesome hors du chemin critique : la feuille bloquait le rendu
        ~1 s (connexion cross-origin). Les icônes sont décoratives, elles
        accompagnent toujours un libellé texte. -->
@@ -378,22 +378,39 @@
     <div class="hero-left">
       <span class="hero-flag">Rénovation et béton ciré à Paris</span>
       <h1>La rénovation intérieure,<br>dans le sens du <em>détail</em>.</h1>
-      <p>Du béton ciré aux rénovations complètes, nous réunissons tous les savoir-faire du bâtiment pour donner vie à vos projets. Une exigence artisanale, des solutions adaptées à chaque budget.</p>
+      <p>Béton ciré fabriqué dans notre atelier, rénovation complète et tous les corps de métier, à Paris, en Île-de-France et à Bruxelles. Un seul interlocuteur, un devis détaillé sous 24 h ouvrées.</p>
       <div class="hero-actions" id="heroDevis">
         <a href="contact" class="btn btn-primary"><i class="fas fa-file-alt"></i> Demander un devis</a>
-        <a href="services" class="btn btn-ghost-dark">Nos services <i class="fas fa-arrow-right"></i></a>
+        <a href="tarifs" class="hero-link">Voir les tarifs indicatifs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
       </div>
       <div class="hero-trust">
-        <span>Réponse sous 24h</span>
-        <span>Devis 100% gratuit</span>
-        <span>Sans engagement</span>
+        <span>Réponse sous 24h ouvrées</span>
+        <span>Devis gratuit et sans engagement</span>
       </div>
+      <a class="hero-rating" href="#avis" aria-label="Note de 4,9 sur 5 sur Google, 14 avis, voir les avis">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <strong>4,9</strong> sur Google · 14 avis
+      </a>
     </div>
     <div class="hero-right">
       <img src="images/image3.webp" srcset="images/image3-480.webp 480w, images/image3-640.webp 640w, images/image3-900.webp 900w, images/image3.webp 903w" sizes="(max-width: 1024px) 100vw, 52vw" alt="Réalisation Ben&amp;Bat, béton ciré premium" loading="eager" fetchpriority="high" width="903" height="1600">
       <div class="hero-right-overlay"></div>
     </div>
   </section>
+
+  <!-- ══════════ TRUST BAR ══════════ -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-bar-inner">
+        <div class="trust-item"><i class="fas fa-shield-alt"></i><span>Assurance <strong>décennale</strong></span></div>
+        <div class="trust-item"><i class="fas fa-file-contract"></i><span><strong>RC Pro</strong> incluse</span></div>
+        <div class="trust-item"><i class="fas fa-map-marker-alt"></i><span>Paris, <strong>Île-de-France</strong></span></div>
+        <div class="trust-item"><i class="fas fa-map-marker-alt"></i><span><strong>Bruxelles</strong></span></div>
+        <div class="trust-item"><i class="fas fa-calendar-check"></i><span>Garantie <strong>30 jours</strong> post-chantier</span></div>
+        <div class="trust-item"><i class="fas fa-star"></i><a href="#avis" style="display:contents"><span>Note <strong>4,9/5</strong> sur Google (14 avis)</span></a></div>
+      </div>
+    </div>
+  </div>
 
   <!-- ══════════ SERVICES ══════════ -->
   <section class="section" id="services">
@@ -531,10 +548,6 @@
               <div class="gallery-overlay"><span class="gallery-label">Cuisine moderne, Paris</span></div>
             </div>
             <div class="hp-slide">
-              <img src="images/image3.webp" srcset="images/image3-480.webp 480w, images/image3-640.webp 640w, images/image3-900.webp 900w, images/image3.webp 903w" sizes="(max-width: 600px) 82vw, (max-width: 900px) 47vw, 34vw" alt="Béton ciré salle de bains, Ben&amp;Bat" loading="lazy" width="903" height="1600">
-              <div class="gallery-overlay"><span class="gallery-label">Béton ciré, Salle de bains</span></div>
-            </div>
-            <div class="hp-slide">
               <img src="images/image7.webp" srcset="images/image7-480.webp 480w, images/image7-640.webp 640w, images/image7-900.webp 900w" sizes="(max-width: 600px) 82vw, (max-width: 900px) 47vw, 34vw" alt="Cuisine avec îlot, Neuilly, Ben&amp;Bat" loading="lazy" width="1200" height="1600">
               <div class="gallery-overlay"><span class="gallery-label">Cuisine avec îlot, Neuilly</span></div>
             </div>
@@ -603,35 +616,30 @@
           <p>Nos équipes allient maîtrise technique et sens du détail pour livrer des travaux qui durent, en France comme en Belgique.</p>
           <div class="why-points">
             <div class="why-point">
-              <div class="why-point-icon"><i class="fas fa-certificate"></i></div>
               <div>
                 <h4>Artisans qualifiés, chantiers assurés</h4>
                 <p>Assurance décennale et RC Professionnelle sur tous nos chantiers. Chaque corps de métier est confié à un spécialiste de sa discipline, jamais à un généraliste.</p>
               </div>
             </div>
             <div class="why-point">
-              <div class="why-point-icon"><i class="fas fa-clock"></i></div>
               <div>
                 <h4>Des délais tenus</h4>
                 <p>Planification rigoureuse à chaque étape. Nos engagements de livraison sont tenus, sans mauvaise surprise.</p>
               </div>
             </div>
             <div class="why-point">
-              <div class="why-point-icon"><i class="fas fa-euro-sign"></i></div>
               <div>
                 <h4>Prix accessibles, devis transparent et détaillé</h4>
                 <p>Pas uniquement le haut de gamme : du petit réaménagement à la rénovation complète, chaque projet trouve sa solution. Devis gratuit et détaillé, sans frais cachés, avant le premier coup de marteau.</p>
               </div>
             </div>
             <div class="why-point">
-              <div class="why-point-icon"><i class="fas fa-shield-alt"></i></div>
               <div>
                 <h4>Garantie post-chantier</h4>
                 <p>Bilan à 30 jours après livraison. Nous revenons sans discussion si quelque chose ne vous convient pas.</p>
               </div>
             </div>
             <div class="why-point">
-              <div class="why-point-icon"><i class="fas fa-route"></i></div>
               <div>
                 <h4>Un seul interlocuteur, du premier contact au bilan</h4>
                 <p>Une même personne coordonne les intervenants et vous répond, de la prise de contact jusqu'à la remise des clés.</p>
@@ -644,7 +652,7 @@
   </section>
 
   <!-- ══════════ TÉMOIGNAGES ══════════ -->
-  <section class="section" style="background: var(--bg-alt);">
+  <section class="section" style="background: var(--bg-alt);" id="avis">
     <div class="container">
       <div class="section-intro center">
         <span class="eyebrow">Avis clients</span>
@@ -699,20 +707,6 @@
       </div>
     </div>
   </section>
-
-  <!-- ══════════ TRUST BAR ══════════ -->
-  <div class="trust-bar">
-    <div class="container">
-      <div class="trust-bar-inner">
-        <div class="trust-item"><i class="fas fa-shield-alt"></i><span>Assurance <strong>décennale</strong></span></div>
-        <div class="trust-item"><i class="fas fa-file-contract"></i><span><strong>RC Pro</strong> incluse</span></div>
-        <div class="trust-item"><i class="fas fa-flag"></i><span>Paris, <strong>Île-de-France</strong></span></div>
-        <div class="trust-item"><i class="fas fa-flag"></i><span><strong>Bruxelles</strong></span></div>
-        <div class="trust-item"><i class="fas fa-calendar-check"></i><span>Garantie <strong>30 jours</strong> post-chantier</span></div>
-        <div class="trust-item"><i class="fas fa-star"></i><span>Note <strong>4,9/5</strong> sur Google</span></div>
-      </div>
-    </div>
-  </div>
 
   <!-- ══════════ FAQ ══════════ -->
   <section class="section" id="faq">
